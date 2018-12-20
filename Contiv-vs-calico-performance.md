@@ -7,9 +7,7 @@ Build # | contiv_1t_16r | contiv_4t_16r | calico_1t_16r | calico_4t_16r
 5 | 13,967 | 12,036 | 10,715 | 9,185
 6 | 14,596 | 11,476 | 8,707 | 9,553
 
-[[tests/images/100connections.png]]
-
-![](tests/images/100connections.png)
+![](https://github.com/contiv/vpp/blob/master/tests/images/100connections.png)
 
 Build # | contiv_1t_4r | contiv_4t_4r | calico_1t_4r | calico_4t_4r
 --- | --- | --- | --- | ---
@@ -19,3 +17,5 @@ Build # | contiv_1t_4r | contiv_4t_4r | calico_1t_4r | calico_4t_4r
 4 | 15,102 | 16,975 | 12,943 | 12,920
 5 | 15,669 | 16,908 | 13,706 | 12,737
 6 | 18,236 | 16,449 | 13,914 | 12,396
+
+![](https://github.com/contiv/vpp/blob/master/tests/images/1000connections.png)
